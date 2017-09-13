@@ -1,3 +1,7 @@
 # [學習筆記](home)
 # [第一周](week1.md)
 # [第二周](week..md)
+# [第三周](week..md)
+# [第四周](week..md)
+# [第五周](week..md)
+# [第六周](week..md)
